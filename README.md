@@ -75,6 +75,10 @@ STS2Mod-回调同步/
 - 感谢《杀戮尖塔 2》制作组为方便玩家制作 mod 所做的努力。
 - 感谢 Baselib 制作者提供的文档。
 
-## 开源地址
+## 仓库地址
 
 <https://github.com/Rim-World/STS2Mod-Revert-Synchronize>
+
+## 许可
+
+本项目原创代码与文档采用 [MITNC-1.0（MIT + No Claude）](https://github.com/the-shop/mitnc) 许可，许可证全文见 [LICENSE](LICENSE)。该许可基于 MIT 风格条款，排除了 Anthropic, PBC 及其关联方，并要求衍生作品保留相同的排除条款；它是源码可用许可，不是 OSI 认可的开源许可。
